@@ -4,10 +4,10 @@ Official public distribution repository for **SSTP VPN** Android signed APK rele
 
 ## Latest Release
 
-- **Version**: `1.6.0` (`android-v1.6.0`, `versionCode` `10`)
-- **Release Page**: https://github.com/arkaadia/sstp-vpn-releases/releases/tag/android-v1.6.0
-- **Direct APK Download**: [sstp-vpn-android-1.6.0.apk](https://github.com/arkaadia/sstp-vpn-releases/releases/download/android-v1.6.0/sstp-vpn-android-1.6.0.apk)
-- **APK SHA-256**: `d96cbb0089bc8ea7f2f9815f77716e8da8dc673a63822da16e1c66db9ca9dcd4`
+- **Version**: `1.7.0` (`android-v1.7.0`, `versionCode` `11`)
+- **Release Page**: https://github.com/arkaadia/sstp-vpn-releases/releases/tag/android-v1.7.0
+- **Direct APK Download**: [sstp-vpn-android-1.7.0.apk](https://github.com/arkaadia/sstp-vpn-releases/releases/download/android-v1.7.0/sstp-vpn-android-1.7.0.apk)
+- **APK SHA-256**: `18bf396ab18add180af3471a280dcf387176b0ebef267abf8664269d95d1a5c0`
 
 ## Contents
 
